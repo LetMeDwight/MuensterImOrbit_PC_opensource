@@ -1,0 +1,11 @@
+The Credits Template PNG uses JetBrainsMono-Medium. Please use the same font so everything looks consistent.
+
+1. Install the "JetBrainsMono-Medium" font on your PC (found in the "Assets/fonts/JetBrainsMono-Medium" folder).
+2. Open PC_CreditsTemplate.png from "Assets/Sprites/UI Sprites" in an image editor that supports transparency (like Paint.NET, Pinta, GIMP, or Photoshop).
+3. Erase the placeholder name under "Active Project Lead & Lead Developer" and replace it with your username (or your team's usernames if you are working together).
+4. Fill in the empty rows under "Music Credits" with the artists and tracks you added (or erase/shorten that section if you prefer to keep the game without background music).
+
+Font Settings for Pinta:
+- Font Size: 21pt
+- Text Color Hex: #FFFFFFFF
+

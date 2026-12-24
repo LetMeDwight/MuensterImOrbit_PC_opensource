@@ -1,0 +1,49 @@
+# Unity-Standardordner
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Mm]eine[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/.utmp/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Asset-Cache & Crash-Dumps
+sysinfo.txt
+crashlytics-build.properties
+
+# IDE & generierte Projektdateien
+/.vs/
+/.vscode/
+.vsconfig
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Exportierte Builds & Keystores (zur Sicherheit)
+*.apk
+*.aab
+*.unitypackage
+*.app
+*.keystore
+*.jks
+
+# OS-Müll
+.DS_Store
+Thumbs.db
+

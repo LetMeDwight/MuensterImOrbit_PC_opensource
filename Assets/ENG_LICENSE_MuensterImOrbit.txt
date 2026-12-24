@@ -1,0 +1,93 @@
+////////////////////////////////////////////////////////////////////////////////
+#                       ENGLISCHE VERSION / ENGLISH VERSION                    #
+#------------------------------------------------------------------------------#
+#                             License Agreement                                #
+#                for "Münster im Orbit" - A game by LetMeDwight                #
+////////////////////////////////////////////////////////////////////////////////
+
+Software Owner: LetMeDwight  
+Game Title: Münster im Orbit (Unity Project / Source Code & Assets)  
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. --Licensing (MIT License for Code & Assets) & Third-Party Assets:--  
+   Unless explicitly excluded below, the Unity project "Münster im Orbit" as well 
+   as all associated original C# scripts, graphics, sprites, UI elements, audio 
+   files, prefabs, and other project resources created by the developer are 
+   licensed under the MIT License. 
+
+   You are free to use, copy, modify, merge, publish, distribute, sublicense, 
+   monetize, and/or sell copies or modified versions of this project and all 
+   included original assets (whether for free or commercially).
+
+   Exception (Third-Party / Tribute Audio):
+   The following files are explicitly excluded from the MIT License and remain 
+   the property of their respective rights holders (All Rights Reserved):
+   - Assets/Audios/Resources/voice_StabileSprechStunde.ogg
+   - Assets/Audios/Resources/TrollwutLachen.ogg
+   - Assets/Audios/Resources/TrollwutEndingMusic.ogg
+
+   These audio files are included solely for the completeness of the original 
+   project and may not be reused, extracted, or redistributed under the MIT License. 
+   For third-party public builds, releases, or commercial projects, these files must 
+   be removed or replaced with original audio prior to distribution (unless separate 
+   permission is obtained from the respective rights holders).
+
+   Third-Party Fonts:
+   Included third-party fonts (e.g., JetBrains Mono, Fortress Tech) remain subject 
+   to their respective accompanying licenses within the project (SIL OFL 1.1 / 
+   CC0 1.0) rather than the MIT License.
+
+2. --Conditions & Name Protection (Attribution):--  
+   The requirement for using, modifying, or redistributing this project is that the 
+   original copyright notice (Copyright (c) 2026 LetMeDwight) and the permission 
+   notice below remain included in all copies or substantial portions of the software. 
+
+   This license does not grant permission to impersonate the original developer 
+   (LetMeDwight) or use the game's title misleadingly for third-party projects.
+
+3. --Disclaimer of Liability:--  
+   This project is provided as is. LetMeDwight shall not be held liable for any 
+   technical issues, crashes, or damages arising from the use of this software or 
+   modified versions created by third parties. Use of this project is at your own risk.
+
+4. --Data Protection:--  
+   The project itself does not collect, store, or transmit any personal user data 
+   outside of the user's device. Local data (such as save files or settings) are 
+   stored exclusively on the user's device.
+
+   However, third-party distribution or hosting platforms (such as GitHub, Itch.io, 
+   or Google Play) may collect anonymous or aggregated telemetry and download 
+   statistics in accordance with their respective privacy policies.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+                         FULL MIT LICENSE TEXT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Official MIT License Web Link:
+https://opensource.org/licenses/MIT
+
+Full License Text:
+
+MIT License
+
+Copyright (c) 2026 LetMeDwight
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is furnished
+to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+

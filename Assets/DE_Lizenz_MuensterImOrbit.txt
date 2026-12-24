@@ -1,0 +1,98 @@
+////////////////////////////////////////////////////////////////////////////////
+#                       DEUTSCHE VERSION / GERMAN VERSION                      #
+#------------------------------------------------------------------------------#
+#                             Lizenzvereinbarung                               #
+#               für "Münster im Orbit" - Ein Spiel von LetMeDwight             #
+////////////////////////////////////////////////////////////////////////////////
+
+Urheber / Entwickler: LetMeDwight  
+Spielname: Münster im Orbit (Unity-Projekt / Quellcode & Assets)  
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. --Lizenzierung (MIT-Lizenz für Code & Assets) & Drittanbieter-Assets:--  
+   Das Unity-Projekt „Münster im Orbit“ sowie alle zugehörigen, vom Entwickler 
+   erstellten C#-Skripte, Grafiken, Sprites, UI-Elemente, Audio-Dateien, Prefabs 
+   und sonstigen Projektressourcen stehen – soweit nachfolgend nicht ausdrücklich 
+   ausgenommen – unter der MIT-Lizenz. 
+
+   Sie dürfen dieses Projekt und alle enthaltenen eigenen Ressourcen uneingeschränkt 
+   nutzen, kopieren, verändern, zusammenführen, veröffentlichen, verbreiten, 
+   unterlizenzieren, monetarisieren und/oder modifizierte Versionen (kostenlos oder 
+   kostenpflichtig) weitergeben und verkaufen. 
+
+   Ausnahme (Drittanbieter- / Tribut-Audio):
+   Folgende Dateien sind ausdrücklich von der MIT-Lizenz ausgenommen und bleiben 
+   Eigentum der jeweiligen Rechteinhaber (Alle Rechte vorbehalten):
+   - Assets/Audios/Resources/voice_StabileSprechStunde.ogg
+   - Assets/Audios/Resources/TrollwutLachen.ogg
+   - Assets/Audios/Resources/TrollwutEndingMusic.ogg
+
+   Diese Audio-Dateien werden ausschließlich zur Vollständigkeit des Original-Projekts 
+   mitgeliefert und dürfen nicht unter der MIT-Lizenz weiterverwendet, extrahiert 
+   oder weiterverbreitet werden. Bei eigenen öffentlichen Builds, Veröffentlichungen 
+   oder kommerziellen Projekten Dritter müssen diese Dateien vorab entfernt oder durch 
+   eigenes Audio ersetzt werden (sofern keine separate Erlaubnis der Rechteinhaber 
+   vorliegt).
+
+   Drittanbieter-Schriftarten:
+   Enthaltene Schriftarten von Drittanbietern (z. B. JetBrains Mono, Fortress Tech) 
+   unterliegen ihren jeweils im Projekt beiliegenden eigenen Lizenzen (SIL OFL 1.1 
+   bzw. CC0 1.0) und nicht der MIT-Lizenz.
+
+2. --Nutzungsbedingung & Namensschutz (Attribution):--  
+   Die Bedingung für die Nutzung, Modifikation oder Weiterverbreitung ist, dass der 
+   ursprüngliche Urheberrechtshinweis (Copyright (c) 2026 LetMeDwight) sowie der 
+   untenstehende Lizenztext in allen Kopien oder wesentlichen Teilen der Software 
+   erhalten bleiben. 
+
+   Die Lizenz berechtigt nicht dazu, sich als der ursprüngliche Entwickler (LetMeDwight) 
+   auszugeben oder den Spielnamen irreführend für eigene Projekte zu missbrauchen.
+
+3. --Haftungsausschluss:--  
+   Dieses Projekt wird wie besehen bereitgestellt. LetMeDwight übernimmt keine Haftung 
+   für technische Störungen, Abstürze oder Schäden, die durch die Nutzung dieser 
+   Software oder durch modifizierte Versionen von Drittherstellern entstehen können. 
+   Die Nutzung erfolgt auf eigenes Risiko.
+
+4. --Datenschutz:--  
+   Das Projekt selbst sammelt, speichert oder überträgt keine personenbezogenen Daten 
+   außerhalb des Geräts des Nutzers. Lokale Daten (z. B. Spielstände oder Einstellungen) 
+   werden ausschließlich auf dem Gerät des Nutzers gespeichert.
+
+   Drittanbieter-Plattformen, über die das Projekt vertrieben oder gehostet wird 
+   (wie GitHub, Itch.io oder Google Play), können jedoch anonyme oder aggregierte 
+   Daten in Bezug auf Downloads, Nutzungsstatistiken oder Telemetriedaten erheben, 
+   entsprechend ihren jeweiligen Datenschutzrichtlinien.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+                         VOLLSTÄNDIGE MIT-LIZENZ
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Offizieller Weblink zur MIT-Lizenz:
+https://opensource.org/licenses/MIT
+
+Vollständiger Lizenztext:
+
+MIT License
+
+Copyright (c) 2026 LetMeDwight
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is furnished
+to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+

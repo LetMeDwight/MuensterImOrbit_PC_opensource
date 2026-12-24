@@ -1,0 +1,19 @@
+I had to remove the background music from this repo for copyright reasons. All sound effects are still included, only the music files are gone.
+
+If you want music in your build, just put your own audio files in this folder ("Assets/Audios/Resources/") and drag them directly into the AudioSources "snd_BGMAudio" in every Unity scene.
+
+Important: The Script "EnableDisable_CreditsPanel.cs" is the ONLY script in the entire project where the BGM is switched via code. Make sure to open that script, remove the old music filenames, and enter the exact filenames of your own Main Menu and Credits music instead (without file extensions). Everywhere else in the game, the music is just assigned directly in the Inspector/scenes in the Audio Source of snd_BGMAudio.
+
+Original tracks that were used in the game:
+- Main Menu: Godmode - Landing
+- Level 1: Brian Bolger - Black Mass
+- Level 2: Godmode - Future Renaissance
+- Level 3: Godmode - In the Garden
+- Level 4: Godmode - On the Island
+- Level 5: Godmode - Sloppy Clav
+- Level 6: Godmode - To Pass Time
+- Level 7: Godmode - Traversing
+- Level 8: Godmode - Trickling Up
+- Level 9 + Credits: Godmode - Wehrmut
+- Level 10: Godmode - Hypnosis
+

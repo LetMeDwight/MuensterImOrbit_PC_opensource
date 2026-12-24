@@ -1,0 +1,1144 @@
+fileFormatVersion: 2
+guid: 1629ee9e408083c48bd77ededa0f37ef
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2919490319369470094
+    second: ImageText_SpeedrunTimer_0
+  - first:
+      213: 6840235834709128945
+    second: ImageText_SpeedrunTimer_1
+  - first:
+      213: -529378047152092899
+    second: ImageText_SpeedrunTimer_2
+  - first:
+      213: 3295732125811677415
+    second: ImageText_SpeedrunTimer_3
+  - first:
+      213: -5224247777042389774
+    second: ImageText_SpeedrunTimer_4
+  - first:
+      213: 7796347811533834864
+    second: ImageText_SpeedrunTimer_5
+  - first:
+      213: -5811226675618569195
+    second: ImageText_SpeedrunTimer_6
+  - first:
+      213: 2885789257687831621
+    second: ImageText_SpeedrunTimer_7
+  - first:
+      213: -4810191892163953710
+    second: ImageText_SpeedrunTimer_8
+  - first:
+      213: 449096266673755390
+    second: ImageText_SpeedrunTimer_9
+  - first:
+      213: -8970511667856827271
+    second: ImageText_SpeedrunTimer_10
+  - first:
+      213: 7430680019122270408
+    second: ImageText_SpeedrunTimer_11
+  - first:
+      213: -9006620845231502246
+    second: ImageText_SpeedrunTimer_12
+  - first:
+      213: -223381278717490938
+    second: ImageText_SpeedrunTimer_13
+  - first:
+      213: 1318280330398533642
+    second: ImageText_SpeedrunTimer_14
+  - first:
+      213: 4415461595166615019
+    second: ImageText_SpeedrunTimer_15
+  - first:
+      213: -7060799919756801082
+    second: ImageText_SpeedrunTimer_16
+  - first:
+      213: -6726066411588337311
+    second: ImageText_SpeedrunTimer_17
+  - first:
+      213: 171401767980855952
+    second: ImageText_SpeedrunTimer_18
+  - first:
+      213: 61273195469629373
+    second: ImageText_SpeedrunTimer_19
+  - first:
+      213: -6452467949494268937
+    second: ImageText_SpeedrunTimer_20
+  - first:
+      213: -3742397920032689469
+    second: ImageText_SpeedrunTimer_21
+  - first:
+      213: 8059781505972549794
+    second: ImageText_SpeedrunTimer_22
+  - first:
+      213: 7052472041900040423
+    second: ImageText_SpeedrunTimer_23
+  - first:
+      213: 8867870577673683895
+    second: ImageText_SpeedrunTimer_24
+  - first:
+      213: 1610311702609059188
+    second: ImageText_SpeedrunTimer_25
+  - first:
+      213: -381475423366674336
+    second: ImageText_SpeedrunTimer_26
+  - first:
+      213: -713850603650604060
+    second: ImageText_SpeedrunTimer_27
+  - first:
+      213: -1320224154161981923
+    second: ImageText_SpeedrunTimer_28
+  - first:
+      213: 5134627328778913860
+    second: ImageText_SpeedrunTimer_29
+  - first:
+      213: 8701612408673030730
+    second: ImageText_SpeedrunTimer_30
+  - first:
+      213: 1459651582476708980
+    second: ImageText_SpeedrunTimer_31
+  - first:
+      213: -6586420276756267855
+    second: ImageText_SpeedrunTimer_32
+  - first:
+      213: 3946930220309510345
+    second: ImageText_SpeedrunTimer_33
+  - first:
+      213: 959397673477201342
+    second: ImageText_SpeedrunTimer_34
+  - first:
+      213: -6845961128038808650
+    second: ImageText_SpeedrunTimer_35
+  - first:
+      213: 1972455505377665565
+    second: ImageText_SpeedrunTimer_36
+  - first:
+      213: 8423619803415130626
+    second: ImageText_SpeedrunTimer_37
+  - first:
+      213: 1357087629845963759
+    second: ImageText_SpeedrunTimer_38
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 2048
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 100
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ImageText_SpeedrunTimer_0
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 9
+        width: 18
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8085333afc148820800000000000000
+      internalID: 2919490319369470094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImageText_SpeedrunTimer_1
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 9
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f63cb320466dee50800000000000000
+      internalID: 6840235834709128945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImageText_SpeedrunTimer_2
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 9
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d190c9b887547a8f0800000000000000
+      internalID: -529378047152092899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImageText_SpeedrunTimer_3
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 9
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e819d928eaccbd20800000000000000
+      internalID: 3295732125811677415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImageText_SpeedrunTimer_4
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 9
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f4a3c6735ebf77b0800000000000000
+      internalID: -5224247777042389774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImageText_SpeedrunTimer_5
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 9
+        width: 42
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07a4edb1701323c60800000000000000
+      internalID: 7796347811533834864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImageText_SpeedrunTimer_6
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 9
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5142b72b0206a5fa0800000000000000
+      internalID: -5811226675618569195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImageText_SpeedrunTimer_7
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 9
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5441f115a026c0820800000000000000
+      internalID: 2885789257687831621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImageText_SpeedrunTimer_8
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 9
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2db7a16a5f3ce3db0800000000000000
+      internalID: -4810191892163953710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImageText_SpeedrunTimer_9
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 9
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef41b05dca28b3600800000000000000
+      internalID: 449096266673755390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImageText_SpeedrunTimer_10
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 9
+        width: 35
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97c95e77a27528380800000000000000
+      internalID: -8970511667856827271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImageText_SpeedrunTimer_11
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 9
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c03063ab141f1760800000000000000
+      internalID: 7430680019122270408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImageText_SpeedrunTimer_12
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 9
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5c09557f0e020380800000000000000
+      internalID: -9006620845231502246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImageText_SpeedrunTimer_13
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 9
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 609429819e366ecf0800000000000000
+      internalID: -223381278717490938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImageText_SpeedrunTimer_14
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 9
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a080ac7d9f87b4210800000000000000
+      internalID: 1318280330398533642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImageText_SpeedrunTimer_15
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 9
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be5294b3deed64d30800000000000000
+      internalID: 4415461595166615019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImageText_SpeedrunTimer_16
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 9
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cb0ac8f1eff20e90800000000000000
+      internalID: -7060799919756801082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImageText_SpeedrunTimer_17
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 9
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16147912c3638a2a0800000000000000
+      internalID: -6726066411588337311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImageText_SpeedrunTimer_18
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 9
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0927f56fff0f06200800000000000000
+      internalID: 171401767980855952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImageText_SpeedrunTimer_19
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 9
+        width: 42
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db7683a85afa9d000800000000000000
+      internalID: 61273195469629373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImageText_SpeedrunTimer_20
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 9
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fb0dc9269a3476a0800000000000000
+      internalID: -6452467949494268937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImageText_SpeedrunTimer_21
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 9
+        width: 35
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c27a487be4501cc0800000000000000
+      internalID: -3742397920032689469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImageText_SpeedrunTimer_22
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 9
+        width: 35
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a8b1ceb3981adf60800000000000000
+      internalID: 8059781505972549794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImageText_SpeedrunTimer_23
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 9
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e063ddd4f96fd160800000000000000
+      internalID: 7052472041900040423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImageText_SpeedrunTimer_24
+      rect:
+        serializedVersion: 2
+        x: 1065
+        y: 9
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b3c0607e41011b70800000000000000
+      internalID: 8867870577673683895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImageText_SpeedrunTimer_25
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 9
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47ddaa336f9f85610800000000000000
+      internalID: 1610311702609059188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImageText_SpeedrunTimer_26
+      rect:
+        serializedVersion: 2
+        x: 1143
+        y: 9
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06800b3af1ab4baf0800000000000000
+      internalID: -381475423366674336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImageText_SpeedrunTimer_27
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 9
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e325ba78a4e716f0800000000000000
+      internalID: -713850603650604060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImageText_SpeedrunTimer_28
+      rect:
+        serializedVersion: 2
+        x: 1221
+        y: 9
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d16d84b602f9dade0800000000000000
+      internalID: -1320224154161981923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImageText_SpeedrunTimer_29
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 9
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44841e1e95cd14740800000000000000
+      internalID: 5134627328778913860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImageText_SpeedrunTimer_30
+      rect:
+        serializedVersion: 2
+        x: 1299
+        y: 9
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a425610f16652c870800000000000000
+      internalID: 8701612408673030730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImageText_SpeedrunTimer_31
+      rect:
+        serializedVersion: 2
+        x: 1338
+        y: 9
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47c6c557169b14410800000000000000
+      internalID: 1459651582476708980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImageText_SpeedrunTimer_32
+      rect:
+        serializedVersion: 2
+        x: 1377
+        y: 24
+        width: 26
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bc338697a55894a0800000000000000
+      internalID: -6586420276756267855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImageText_SpeedrunTimer_33
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 9
+        width: 42
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c87dc6af1056c630800000000000000
+      internalID: 3946930220309510345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImageText_SpeedrunTimer_34
+      rect:
+        serializedVersion: 2
+        x: 1455
+        y: 9
+        width: 11
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebdd1f5d917705d00800000000000000
+      internalID: 959397673477201342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImageText_SpeedrunTimer_35
+      rect:
+        serializedVersion: 2
+        x: 1471
+        y: 9
+        width: 42
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b34d1120a24ef0a0800000000000000
+      internalID: -6845961128038808650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImageText_SpeedrunTimer_36
+      rect:
+        serializedVersion: 2
+        x: 1518
+        y: 9
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d12ac45e4d19f5b10800000000000000
+      internalID: 1972455505377665565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImageText_SpeedrunTimer_37
+      rect:
+        serializedVersion: 2
+        x: 1557
+        y: 9
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2023189b495b6e470800000000000000
+      internalID: 8423619803415130626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ImageText_SpeedrunTimer_38
+      rect:
+        serializedVersion: 2
+        x: 1596
+        y: 9
+        width: 18
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe3ab0a520855d210800000000000000
+      internalID: 1357087629845963759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ImageText_SpeedrunTimer_0: 2919490319369470094
+      ImageText_SpeedrunTimer_1: 6840235834709128945
+      ImageText_SpeedrunTimer_10: -8970511667856827271
+      ImageText_SpeedrunTimer_11: 7430680019122270408
+      ImageText_SpeedrunTimer_12: -9006620845231502246
+      ImageText_SpeedrunTimer_13: -223381278717490938
+      ImageText_SpeedrunTimer_14: 1318280330398533642
+      ImageText_SpeedrunTimer_15: 4415461595166615019
+      ImageText_SpeedrunTimer_16: -7060799919756801082
+      ImageText_SpeedrunTimer_17: -6726066411588337311
+      ImageText_SpeedrunTimer_18: 171401767980855952
+      ImageText_SpeedrunTimer_19: 61273195469629373
+      ImageText_SpeedrunTimer_2: -529378047152092899
+      ImageText_SpeedrunTimer_20: -6452467949494268937
+      ImageText_SpeedrunTimer_21: -3742397920032689469
+      ImageText_SpeedrunTimer_22: 8059781505972549794
+      ImageText_SpeedrunTimer_23: 7052472041900040423
+      ImageText_SpeedrunTimer_24: 8867870577673683895
+      ImageText_SpeedrunTimer_25: 1610311702609059188
+      ImageText_SpeedrunTimer_26: -381475423366674336
+      ImageText_SpeedrunTimer_27: -713850603650604060
+      ImageText_SpeedrunTimer_28: -1320224154161981923
+      ImageText_SpeedrunTimer_29: 5134627328778913860
+      ImageText_SpeedrunTimer_3: 3295732125811677415
+      ImageText_SpeedrunTimer_30: 8701612408673030730
+      ImageText_SpeedrunTimer_31: 1459651582476708980
+      ImageText_SpeedrunTimer_32: -6586420276756267855
+      ImageText_SpeedrunTimer_33: 3946930220309510345
+      ImageText_SpeedrunTimer_34: 959397673477201342
+      ImageText_SpeedrunTimer_35: -6845961128038808650
+      ImageText_SpeedrunTimer_36: 1972455505377665565
+      ImageText_SpeedrunTimer_37: 8423619803415130626
+      ImageText_SpeedrunTimer_38: 1357087629845963759
+      ImageText_SpeedrunTimer_4: -5224247777042389774
+      ImageText_SpeedrunTimer_5: 7796347811533834864
+      ImageText_SpeedrunTimer_6: -5811226675618569195
+      ImageText_SpeedrunTimer_7: 2885789257687831621
+      ImageText_SpeedrunTimer_8: -4810191892163953710
+      ImageText_SpeedrunTimer_9: 449096266673755390
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
