@@ -35,15 +35,6 @@ crashlytics-build.properties
 *.opendb
 *.VC.db
 
-# Exportierte Builds & Keystores (zur Sicherheit)
-*.apk
-*.aab
-*.unitypackage
-*.app
-*.keystore
-*.jks
-
-# OS-Müll
+# OS-Abfall
 .DS_Store
 Thumbs.db
-
