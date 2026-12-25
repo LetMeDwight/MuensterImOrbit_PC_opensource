@@ -1,4 +1,4 @@
-# Münster im Orbit (PC – Open Source)
+# Münster im Orbit (PC - Open Source)
 
 Open-source Unity PC project for **Münster im Orbit**, originally developed by **LetMeDwight**.
 
@@ -7,7 +7,7 @@ This project was originally developed for a German-speaking audience without the
 
 The main goal of this repository is simply to make the code and assets freely accessible **as-is**, so anyone interested can explore the project, build mods, reuse assets, or continue developing it further.
 
-> **Note on Languages:** The in-game UI was updated to English to make the game more accessible internationally. Under the hood, however, the C# scripts still contain a mix of English and a lot of original German comments (as well as some German internal naming). Some parts were kept or translated into English, but there was simply too much German left to translate everything—hope you can forgive that!
+> **Note on Languages:** The in-game UI was updated to English to make the game more accessible internationally. Under the hood, however, the C# scripts still contain a mix of English and a lot of original German comments (as well as some German internal naming). Some parts were kept or translated into English, but there was simply too much German left to translate everything-hope you can forgive that!
 
 ## Requirements
 - **Unity Version:** `6000.3.23f1`
@@ -33,7 +33,7 @@ The following audio files are **excluded from the MIT License** and remain the p
 - `Assets/Audios/Resources/TrollwutEndingMusic.ogg`
 
 ### Third-Party Libraries & Assets
-- **Save Game Free** by Bayat Games – licensed under the **MIT License** (Copyright (c) 2025 Bayat Games, see [`Assets/BayatGames/LICENSE.txt`](Assets/BayatGames/LICENSE.txt) / [GitHub](https://github.com/BayatGames/SaveGameFree)).
-- **Third-Party Fonts** (e.g., *JetBrains Mono*, *Fortress Tech*) – remain subject to their respective accompanying licenses (SIL OFL 1.1 / CC0 1.0) rather than the MIT License.
+- **Save Game Free** by Bayat Games - licensed under the **MIT License** (Copyright (c) 2025 Bayat Games, see [`Assets/BayatGames/LICENSE.txt`](Assets/BayatGames/LICENSE.txt) / [GitHub](https://github.com/BayatGames/SaveGameFree)).
+- **Third-Party Fonts** (e.g., *JetBrains Mono*, *Fortress Tech*) - remain subject to their respective accompanying licenses (SIL OFL 1.1 / CC0 1.0) rather than the MIT License.
 
 For full details (including attribution, disclaimer of liability, and data protection notes), please refer to the license text file inside the `Assets` folder.
